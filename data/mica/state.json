@@ -44,6 +44,11 @@
         true,
         true,
         true
+      ],
+      "2": [
+        true,
+        false,
+        false
       ]
     }
   },
